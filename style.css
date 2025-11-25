@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(151, 151, 255);
+    font-family: "Science Gothic", sans-serif;
+}
+
+.chatbox {
+    width: 30%;
+    margin: 0 auto;
+    margin-top: 15%;
+    font-size: 30px;
+}
+
+.chatbox h2 {
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+button {
+    border: none;
+    outline: 0;
+    border-radius: 20px;
+    padding: 10px 20px;
+    background-color: rgb(205, 190, 219);
+    color: purple;
+    font-weight: bold;
+    font-size: 15px;
+    margin-left: 33%;
+    margin-top: 5%;
+}
+
+.shapes {
+    position: relative;
+    inset: 0;
+    overflow: hidden;
+    border-radius: 50%;
+    z-index: -1;
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+.shape1 {
+    position: absolute;
+    left: 200px;
+    animation: mover 5s linear;
+    width: 200px;
+    height: 200px;
+}
+
+.shape2 {
+    position: absolute;
+    left: 900px;
+    width: 200px;
+    height: 200px;
+    top: 100px;
+    animation: mover 7s linear;
+}
+
+.shape3 {
+    position: absolute;
+    left: 300px;
+    top: 400px;
+    width: 150px;
+    height: 150px;
+    animation: mover 6s linear;
+}
+
+.shape4{
+    position: absolute;
+    left: 500px;
+    top: 200px;
+    width: 200px;
+    height: 200px;
+    animation: mover 5s linear;
+}
+
+.shape5{
+    position: absolute;
+    left: 700px;
+    top: 300px;
+    width: 250px;
+    height: 250px;
+    animation: mover 8s linear;
+}
+/* 
+@keyframes mover{
+    0%{
+        transform: translateY(0) translateX(0);
+        opacity: 1;
+    }
+    100%{
+        transform: translateY(-600px) translateX(-500px);
+        opacity: 0;
+    }   
+} */
+
+@media(max-width: 485px){
+    .chatbox h2{
+        font-size: 60px;
+        text-align: center;
+    }
+}
